@@ -1,1 +1,8 @@
+name: Deploy Action
 
+runs:
+  using: "composite"
+
+  steps:
+    - run: echo "Deploying application..."
+      shell: bash
